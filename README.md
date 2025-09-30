@@ -50,3 +50,5 @@ Esto correrá los tests y validará la conexión y operaciones básicas en la ba
 ---
 
 ✍️ Autor: Jorge Alfonso Pinzón Meneses
+✍️ Autor: Juan Andres Molina Jaimes
+
